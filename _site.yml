@@ -1,0 +1,17 @@
+name: "Pärnumaa Analüüs"
+output_dir: "."
+navbar:
+  title: "Pärnumaa Majandusraport"
+  left:
+    - text: "Pärnumaa ettevõtted"
+      href: index.html
+    - text: "Tööstus"
+      href: Alamjaotus_toostus.html
+    - text: "Ehitus"
+      href: Alamjaotus_ehitus.html
+    - text: "IT ja side"
+      href: Alamjaotus_infoalane.html
+    - text: "Kutse- ja teadustegevus"
+      href: Alamjaotus_infoalane.html
+    - text: "Kõrgtehnoloogilised ja teadusmahukad tegevused"
+      href: Alamjaotus_tehnoloogia.html

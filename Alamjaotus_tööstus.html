@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+<meta name="author" content="Triin Tillart" />
+
+<meta name="date" content="2026-03-31" />
+
+<title>Tööstus</title>
+
+<script src="site_libs/header-attrs-2.31/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Pärnumaa Majandusraport</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">Pärnumaa ettevõtted</a>
+</li>
+<li>
+  <a href="Alamjaotus_toostus.html">Tööstus</a>
+</li>
+<li>
+  <a href="Alamjaotus_ehitus.html">Ehitus</a>
+</li>
+<li>
+  <a href="Alamjaotus_infoalane.html">IT ja side</a>
+</li>
+<li>
+  <a href="Alamjaotus_infoalane.html">Kutse- ja teadustegevus</a>
+</li>
+<li>
+  <a href="Alamjaotus_tehnoloogia.html">Kõrgtehnoloogilised ja teadusmahukad tegevused</a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Tööstus</h1>
+<h4 class="author">Triin Tillart</h4>
+<h4 class="date">2026-03-31</h4>
+
+</div>
+
+
+<div id="tööstuse-analüüs" class="section level2">
+<h2>Tööstuse analüüs</h2>
+<p>Siia faili tuleb tööstuse analüüs ehk millised tööstused on Pärnus ja
+Eestis üldisemalt ning kuidas need erinevad üldisemalt Eesti tasemest.
+Mida toodetakse, palju müüakse, milline on kasum ja palju töötajaid
+rakendatakse.</p>
+<p>Selleks:</p>
+<ul>
+<li>analüüsitakse risttabelis, millised on tööstuse näitajad Eestis
+teisel EMTAK tasandil;</li>
+<li>analüüsitakse risttabelis, millised on tööstuse näitajad Pärnumaal
+teisel EMTAK tasandil;</li>
+<li>võrreldakse ristabelis Pärnumaad ülejäänud Eestiga;</li>
+<li>kuvatakse tulemused joonisel.</li>
+</ul>
+<p>Tööstussektori analüüsimiseks vajalike koondtabelite koostamine. Üle
+Eesti tööstuse alamjaotuse koond, Pärnumaa tööstuse alamjaotuse koond,
+kahe alamjaotuse võrdlus.</p>
+<p>Tabelite välja arvutamine</p>
+<p>Vormistatud tabelite koostamine</p>
+Table:
+<h3 style="font-weight:bold; margin-bottom:20px; color:black;">
+Koondandmed tegevusalade lõikes
+</h3>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="10%" />
+<col width="7%" />
+<col width="9%" />
+<col width="5%" />
+<col width="6%" />
+<col width="9%" />
+<col width="5%" />
+<col width="6%" />
+<col width="5%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Tegevusala</th>
+<th align="right">Müügitulu tegevusalal (tuh eurot)</th>
+<th align="right">Töötajate arv tegevusalal</th>
+<th align="right">Kasum tegevusalal (tuh eurot)</th>
+<th align="right">Tulu töötaja kohta</th>
+<th align="right">Kasum tootaja kohta</th>
+<th align="right">Koondrentaatlus tegevusalal (%)</th>
+<th align="right">Tulu osakaal (%)</th>
+<th align="right">Töötajate osakaal (%)</th>
+<th align="right">Kasumi osakaal (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">10 Toiduainete tootmine</td>
+<td align="right">2 839 656</td>
+<td align="right">11 633</td>
+<td align="right">98 746</td>
+<td align="right">244</td>
+<td align="right">8</td>
+<td align="right">3.5</td>
+<td align="right">16.9</td>
+<td align="right">12.0</td>
+<td align="right">14.2</td>
+</tr>
+<tr class="even">
+<td align="left">11 Joogitootmine</td>
+<td align="right">337 743</td>
+<td align="right">1 270</td>
+<td align="right">19 690</td>
+<td align="right">266</td>
+<td align="right">16</td>
+<td align="right">5.8</td>
+<td align="right">2.0</td>
+<td align="right">1.3</td>
+<td align="right">2.8</td>
+</tr>
+<tr class="odd">
+<td align="left">12 Tubakatoodete tootmine</td>
+<td align="right">5 679</td>
+<td align="right">36</td>
+<td align="right">539</td>
+<td align="right">158</td>
+<td align="right">15</td>
+<td align="right">9.5</td>
+<td align="right">0.0</td>
+<td align="right">0.0</td>
+<td align="right">0.1</td>
+</tr>
+<tr class="even">
+<td align="left">13 Tekstiilitootmine</td>
+<td align="right">295 011</td>
+<td align="right">3 185</td>
+<td align="right">6 640</td>
+<td align="right">93</td>
+<td align="right">2</td>
+<td align="right">2.3</td>
+<td align="right">1.8</td>
+<td align="right">3.3</td>
+<td align="right">1.0</td>
+</tr>
+<tr class="odd">
+<td align="left">14 Roivatootmine</td>
+<td align="right">205 848</td>
+<td align="right">3 612</td>
+<td align="right">8 496</td>
+<td align="right">57</td>
+<td align="right">2</td>
+<td align="right">4.1</td>
+<td align="right">1.2</td>
+<td align="right">3.7</td>
+<td align="right">1.2</td>
+</tr>
+<tr class="even">
+<td align="left">15 Nahatootlemine ning nahktoodete ja muust materjalist
+toodete tootmine</td>
+<td align="right">25 991</td>
+<td align="right">425</td>
+<td align="right">1 187</td>
+<td align="right">61</td>
+<td align="right">3</td>
+<td align="right">4.6</td>
+<td align="right">0.2</td>
+<td align="right">0.4</td>
+<td align="right">0.2</td>
+</tr>
+<tr class="odd">
+<td align="left">16 Puidutootlemine ning puit- ja korktoodete tootmine,
+v.a moobel; olest vm punumismaterjalist toodete tootmine</td>
+<td align="right">3 065 332</td>
+<td align="right">14 642</td>
+<td align="right">169 800</td>
+<td align="right">209</td>
+<td align="right">12</td>
+<td align="right">5.5</td>
+<td align="right">18.3</td>
+<td align="right">15.1</td>
+<td align="right">24.4</td>
+</tr>
+<tr class="even">
+<td align="left">17 Paberi ja pabertoodete tootmine</td>
+<td align="right">278 299</td>
+<td align="right">1 240</td>
+<td align="right">9 040</td>
+<td align="right">224</td>
+<td align="right">7</td>
+<td align="right">3.2</td>
+<td align="right">1.7</td>
+<td align="right">1.3</td>
+<td align="right">1.3</td>
+</tr>
+<tr class="odd">
+<td align="left">18 Trukindus ja salvestiste paljundus</td>
+<td align="right">234 300</td>
+<td align="right">2 096</td>
+<td align="right">10 513</td>
+<td align="right">112</td>
+<td align="right">5</td>
+<td align="right">4.5</td>
+<td align="right">1.4</td>
+<td align="right">2.2</td>
+<td align="right">1.5</td>
+</tr>
+<tr class="even">
+<td align="left">19 Koksi ja puhastatud naftatoodete tootmine</td>
+<td align="right">370 695</td>
+<td align="right">1 194</td>
+<td align="right">30 984</td>
+<td align="right">310</td>
+<td align="right">26</td>
+<td align="right">8.4</td>
+<td align="right">2.2</td>
+<td align="right">1.2</td>
+<td align="right">4.4</td>
+</tr>
+<tr class="odd">
+<td align="left">20 Kemikaalide ja keemiatoodete tootmine</td>
+<td align="right">484 215</td>
+<td align="right">1 937</td>
+<td align="right">29 647</td>
+<td align="right">250</td>
+<td align="right">15</td>
+<td align="right">6.1</td>
+<td align="right">2.9</td>
+<td align="right">2.0</td>
+<td align="right">4.3</td>
+</tr>
+<tr class="even">
+<td align="left">21 Pohifarmaatsiatoodete ja ravimpreparaatide
+tootmine</td>
+<td align="right">71 130</td>
+<td align="right">487</td>
+<td align="right">-7 514</td>
+<td align="right">146</td>
+<td align="right">-15</td>
+<td align="right">-10.6</td>
+<td align="right">0.4</td>
+<td align="right">0.5</td>
+<td align="right">-1.1</td>
+</tr>
+<tr class="odd">
+<td align="left">22 Kummi- ja plasttoodete tootmine</td>
+<td align="right">574 559</td>
+<td align="right">4 135</td>
+<td align="right">29 199</td>
+<td align="right">139</td>
+<td align="right">7</td>
+<td align="right">5.1</td>
+<td align="right">3.4</td>
+<td align="right">4.3</td>
+<td align="right">4.2</td>
+</tr>
+<tr class="even">
+<td align="left">23 Muude mittemetalsetest mineraalidest toodete
+tootmine</td>
+<td align="right">631 137</td>
+<td align="right">3 561</td>
+<td align="right">6 786</td>
+<td align="right">177</td>
+<td align="right">2</td>
+<td align="right">1.1</td>
+<td align="right">3.8</td>
+<td align="right">3.7</td>
+<td align="right">1.0</td>
+</tr>
+<tr class="odd">
+<td align="left">24 Metallitootmine</td>
+<td align="right">115 345</td>
+<td align="right">721</td>
+<td align="right">-7 066</td>
+<td align="right">160</td>
+<td align="right">-10</td>
+<td align="right">-6.1</td>
+<td align="right">0.7</td>
+<td align="right">0.7</td>
+<td align="right">-1.0</td>
+</tr>
+<tr class="even">
+<td align="left">25 Metalltoodete tootmine, v.a masinad ja seadmed</td>
+<td align="right">1 890 624</td>
+<td align="right">13 445</td>
+<td align="right">58 160</td>
+<td align="right">141</td>
+<td align="right">4</td>
+<td align="right">3.1</td>
+<td align="right">11.3</td>
+<td align="right">13.9</td>
+<td align="right">8.3</td>
+</tr>
+<tr class="odd">
+<td align="left">26 Arvutite, elektroonika- ja optikaseadmete
+tootmine</td>
+<td align="right">1 381 497</td>
+<td align="right">6 204</td>
+<td align="right">33 705</td>
+<td align="right">223</td>
+<td align="right">5</td>
+<td align="right">2.4</td>
+<td align="right">8.2</td>
+<td align="right">6.4</td>
+<td align="right">4.8</td>
+</tr>
+<tr class="even">
+<td align="left">27 Elektriseadmete tootmine</td>
+<td align="right">961 434</td>
+<td align="right">5 382</td>
+<td align="right">53 801</td>
+<td align="right">179</td>
+<td align="right">10</td>
+<td align="right">5.6</td>
+<td align="right">5.7</td>
+<td align="right">5.6</td>
+<td align="right">7.7</td>
+</tr>
+<tr class="odd">
+<td align="left">28 Mujal liigitamata masinate ja seadmete tootmine</td>
+<td align="right">625 467</td>
+<td align="right">3 417</td>
+<td align="right">31 335</td>
+<td align="right">183</td>
+<td align="right">9</td>
+<td align="right">5.0</td>
+<td align="right">3.7</td>
+<td align="right">3.5</td>
+<td align="right">4.5</td>
+</tr>
+<tr class="even">
+<td align="left">29 Mootorsoidukite, haagiste ja poolhaagiste
+tootmine</td>
+<td align="right">557 667</td>
+<td align="right">3 011</td>
+<td align="right">-602</td>
+<td align="right">185</td>
+<td align="right">0</td>
+<td align="right">-0.1</td>
+<td align="right">3.3</td>
+<td align="right">3.1</td>
+<td align="right">-0.1</td>
+</tr>
+<tr class="odd">
+<td align="left">30 Muude transpordivahendite tootmine</td>
+<td align="right">214 751</td>
+<td align="right">1 681</td>
+<td align="right">7 713</td>
+<td align="right">128</td>
+<td align="right">5</td>
+<td align="right">3.6</td>
+<td align="right">1.3</td>
+<td align="right">1.7</td>
+<td align="right">1.1</td>
+</tr>
+<tr class="even">
+<td align="left">31 Mooblitootmine</td>
+<td align="right">581 585</td>
+<td align="right">5 945</td>
+<td align="right">13 005</td>
+<td align="right">98</td>
+<td align="right">2</td>
+<td align="right">2.2</td>
+<td align="right">3.5</td>
+<td align="right">6.1</td>
+<td align="right">1.9</td>
+</tr>
+<tr class="odd">
+<td align="left">32 Muu tootmine</td>
+<td align="right">250 145</td>
+<td align="right">2 519</td>
+<td align="right">12 409</td>
+<td align="right">99</td>
+<td align="right">5</td>
+<td align="right">5.0</td>
+<td align="right">1.5</td>
+<td align="right">2.6</td>
+<td align="right">1.8</td>
+</tr>
+<tr class="even">
+<td align="left">33 Masinate ja seadmete remont, hooldus ja
+paigaldus</td>
+<td align="right">794 367</td>
+<td align="right">4 925</td>
+<td align="right">80 434</td>
+<td align="right">161</td>
+<td align="right">16</td>
+<td align="right">10.1</td>
+<td align="right">4.7</td>
+<td align="right">5.1</td>
+<td align="right">11.5</td>
+</tr>
+</tbody>
+</table>
+Table:
+<h3 style="font-weight:bold; margin-bottom:20px; color:black;">
+Koondandmed tegevusalade lõikes Pärnumaal
+</h3>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="10%" />
+<col width="7%" />
+<col width="9%" />
+<col width="5%" />
+<col width="6%" />
+<col width="9%" />
+<col width="5%" />
+<col width="6%" />
+<col width="5%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Tegevusala</th>
+<th align="right">Müügitulu tegevusalal (tuh eurot)</th>
+<th align="right">Töötajate arv tegevusalal</th>
+<th align="right">Kasum tegevusalal (tuh eurot)</th>
+<th align="right">Tulu töötaja kohta</th>
+<th align="right">Kasum tootaja kohta</th>
+<th align="right">Koondrentaatlus tegevusalal (%)</th>
+<th align="right">Tulu osakaal (%)</th>
+<th align="right">Töötajate osakaal (%)</th>
+<th align="right">Kasumi osakaal (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">10 Toiduainete tootmine</td>
+<td align="right">63 014</td>
+<td align="right">413</td>
+<td align="right">1 651</td>
+<td align="right">153</td>
+<td align="right">4</td>
+<td align="right">2.6</td>
+<td align="right">7.2</td>
+<td align="right">6.4</td>
+<td align="right">6.5</td>
+</tr>
+<tr class="even">
+<td align="left">11 Joogitootmine</td>
+<td align="right">603</td>
+<td align="right">9</td>
+<td align="right">-54</td>
+<td align="right">67</td>
+<td align="right">-6</td>
+<td align="right">-9.0</td>
+<td align="right">0.1</td>
+<td align="right">0.1</td>
+<td align="right">-0.2</td>
+</tr>
+<tr class="odd">
+<td align="left">13 Tekstiilitootmine</td>
+<td align="right">66 184</td>
+<td align="right">637</td>
+<td align="right">-292</td>
+<td align="right">104</td>
+<td align="right">0</td>
+<td align="right">-0.4</td>
+<td align="right">7.6</td>
+<td align="right">9.9</td>
+<td align="right">-1.1</td>
+</tr>
+<tr class="even">
+<td align="left">14 Roivatootmine</td>
+<td align="right">15 116</td>
+<td align="right">213</td>
+<td align="right">1 584</td>
+<td align="right">71</td>
+<td align="right">7</td>
+<td align="right">10.5</td>
+<td align="right">1.7</td>
+<td align="right">3.3</td>
+<td align="right">6.2</td>
+</tr>
+<tr class="odd">
+<td align="left">15 Nahatootlemine ning nahktoodete ja muust materjalist
+toodete tootmine</td>
+<td align="right">4 260</td>
+<td align="right">82</td>
+<td align="right">62</td>
+<td align="right">52</td>
+<td align="right">1</td>
+<td align="right">1.4</td>
+<td align="right">0.5</td>
+<td align="right">1.3</td>
+<td align="right">0.2</td>
+</tr>
+<tr class="even">
+<td align="left">16 Puidutootlemine ning puit- ja korktoodete tootmine,
+v.a moobel; olest vm punumismaterjalist toodete tootmine</td>
+<td align="right">191 019</td>
+<td align="right">1 096</td>
+<td align="right">-4</td>
+<td align="right">174</td>
+<td align="right">0</td>
+<td align="right">0.0</td>
+<td align="right">21.8</td>
+<td align="right">17.0</td>
+<td align="right">0.0</td>
+</tr>
+<tr class="odd">
+<td align="left">17 Paberi ja pabertoodete tootmine</td>
+<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">19</td>
+<td align="right">Inf</td>
+<td align="right">Inf</td>
+<td align="right">57.6</td>
+<td align="right">0.0</td>
+<td align="right">0.0</td>
+<td align="right">0.1</td>
+</tr>
+<tr class="even">
+<td align="left">18 Trukindus ja salvestiste paljundus</td>
+<td align="right">2 675</td>
+<td align="right">39</td>
+<td align="right">199</td>
+<td align="right">69</td>
+<td align="right">5</td>
+<td align="right">7.4</td>
+<td align="right">0.3</td>
+<td align="right">0.6</td>
+<td align="right">0.8</td>
+</tr>
+<tr class="odd">
+<td align="left">20 Kemikaalide ja keemiatoodete tootmine</td>
+<td align="right">21 865</td>
+<td align="right">148</td>
+<td align="right">365</td>
+<td align="right">148</td>
+<td align="right">2</td>
+<td align="right">1.7</td>
+<td align="right">2.5</td>
+<td align="right">2.3</td>
+<td align="right">1.4</td>
+</tr>
+<tr class="even">
+<td align="left">22 Kummi- ja plasttoodete tootmine</td>
+<td align="right">31 850</td>
+<td align="right">201</td>
+<td align="right">1 917</td>
+<td align="right">158</td>
+<td align="right">10</td>
+<td align="right">6.0</td>
+<td align="right">3.6</td>
+<td align="right">3.1</td>
+<td align="right">7.5</td>
+</tr>
+<tr class="odd">
+<td align="left">23 Muude mittemetalsetest mineraalidest toodete
+tootmine</td>
+<td align="right">13 276</td>
+<td align="right">108</td>
+<td align="right">716</td>
+<td align="right">123</td>
+<td align="right">7</td>
+<td align="right">5.4</td>
+<td align="right">1.5</td>
+<td align="right">1.7</td>
+<td align="right">2.8</td>
+</tr>
+<tr class="even">
+<td align="left">25 Metalltoodete tootmine, v.a masinad ja seadmed</td>
+<td align="right">183 798</td>
+<td align="right">1 134</td>
+<td align="right">6 767</td>
+<td align="right">162</td>
+<td align="right">6</td>
+<td align="right">3.7</td>
+<td align="right">21.0</td>
+<td align="right">17.6</td>
+<td align="right">26.6</td>
+</tr>
+<tr class="odd">
+<td align="left">26 Arvutite, elektroonika- ja optikaseadmete
+tootmine</td>
+<td align="right">131 805</td>
+<td align="right">764</td>
+<td align="right">5 256</td>
+<td align="right">173</td>
+<td align="right">7</td>
+<td align="right">4.0</td>
+<td align="right">15.1</td>
+<td align="right">11.9</td>
+<td align="right">20.6</td>
+</tr>
+<tr class="even">
+<td align="left">27 Elektriseadmete tootmine</td>
+<td align="right">28 831</td>
+<td align="right">210</td>
+<td align="right">581</td>
+<td align="right">137</td>
+<td align="right">3</td>
+<td align="right">2.0</td>
+<td align="right">3.3</td>
+<td align="right">3.3</td>
+<td align="right">2.3</td>
+</tr>
+<tr class="odd">
+<td align="left">28 Mujal liigitamata masinate ja seadmete tootmine</td>
+<td align="right">22 430</td>
+<td align="right">114</td>
+<td align="right">1 456</td>
+<td align="right">197</td>
+<td align="right">13</td>
+<td align="right">6.5</td>
+<td align="right">2.6</td>
+<td align="right">1.8</td>
+<td align="right">5.7</td>
+</tr>
+<tr class="even">
+<td align="left">29 Mootorsoidukite, haagiste ja poolhaagiste
+tootmine</td>
+<td align="right">19 773</td>
+<td align="right">215</td>
+<td align="right">255</td>
+<td align="right">92</td>
+<td align="right">1</td>
+<td align="right">1.3</td>
+<td align="right">2.3</td>
+<td align="right">3.3</td>
+<td align="right">1.0</td>
+</tr>
+<tr class="odd">
+<td align="left">30 Muude transpordivahendite tootmine</td>
+<td align="right">8 752</td>
+<td align="right">57</td>
+<td align="right">453</td>
+<td align="right">154</td>
+<td align="right">8</td>
+<td align="right">5.2</td>
+<td align="right">1.0</td>
+<td align="right">0.9</td>
+<td align="right">1.8</td>
+</tr>
+<tr class="even">
+<td align="left">31 Mooblitootmine</td>
+<td align="right">23 127</td>
+<td align="right">297</td>
+<td align="right">776</td>
+<td align="right">78</td>
+<td align="right">3</td>
+<td align="right">3.4</td>
+<td align="right">2.6</td>
+<td align="right">4.6</td>
+<td align="right">3.0</td>
+</tr>
+<tr class="odd">
+<td align="left">32 Muu tootmine</td>
+<td align="right">27 732</td>
+<td align="right">532</td>
+<td align="right">2 261</td>
+<td align="right">52</td>
+<td align="right">4</td>
+<td align="right">8.2</td>
+<td align="right">3.2</td>
+<td align="right">8.3</td>
+<td align="right">8.9</td>
+</tr>
+<tr class="even">
+<td align="left">33 Masinate ja seadmete remont, hooldus ja
+paigaldus</td>
+<td align="right">18 640</td>
+<td align="right">163</td>
+<td align="right">1 515</td>
+<td align="right">114</td>
+<td align="right">9</td>
+<td align="right">8.1</td>
+<td align="right">2.1</td>
+<td align="right">2.5</td>
+<td align="right">5.9</td>
+</tr>
+</tbody>
+</table>
+Table:
+<h3 style="color:black; font-weight:bold;">
+Pärnumaa majanduse struktuuri ja soorituse võrdlus Eesti keskmisega
+</h3>
+<table>
+<colgroup>
+<col width="49%" />
+<col width="14%" />
+<col width="14%" />
+<col width="9%" />
+<col width="12%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">Tegevusala</th>
+<th align="right">Müügitulu struktuurne vahe (PP)</th>
+<th align="right">Töötajate struktuurne vahe (PP)</th>
+<th align="right">Rentaabluse vahe (PP)</th>
+<th align="right">Kasumi struktuurne vahe (PP)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">25 Metalltoodete tootmine, v.a masinad ja seadmed</td>
+<td align="right">9.75</td>
+<td align="right">3.73</td>
+<td align="right">0.61</td>
+<td align="right">18.21</td>
+</tr>
+<tr class="even">
+<td align="left">26 Arvutite, elektroonika- ja optikaseadmete
+tootmine</td>
+<td align="right">6.84</td>
+<td align="right">5.46</td>
+<td align="right">1.55</td>
+<td align="right">15.79</td>
+</tr>
+<tr class="odd">
+<td align="left">13 Tekstiilitootmine</td>
+<td align="right">5.81</td>
+<td align="right">6.61</td>
+<td align="right">-2.69</td>
+<td align="right">-2.10</td>
+</tr>
+<tr class="even">
+<td align="left">16 Puidutootlemine ning puit- ja korktoodete tootmine,
+v.a moobel; olest vm punumismaterjalist toodete tootmine</td>
+<td align="right">3.58</td>
+<td align="right">1.90</td>
+<td align="right">-5.54</td>
+<td align="right">-24.39</td>
+</tr>
+<tr class="odd">
+<td align="left">32 Muu tootmine</td>
+<td align="right">1.68</td>
+<td align="right">5.67</td>
+<td align="right">3.19</td>
+<td align="right">7.09</td>
+</tr>
+<tr class="even">
+<td align="left">14 Roivatootmine</td>
+<td align="right">0.50</td>
+<td align="right">-0.42</td>
+<td align="right">6.35</td>
+<td align="right">5.00</td>
+</tr>
+<tr class="odd">
+<td align="left">15 Nahatootlemine ning nahktoodete ja muust materjalist
+toodete tootmine</td>
+<td align="right">0.33</td>
+<td align="right">0.84</td>
+<td align="right">-3.12</td>
+<td align="right">0.07</td>
+</tr>
+<tr class="even">
+<td align="left">22 Kummi- ja plasttoodete tootmine</td>
+<td align="right">0.22</td>
+<td align="right">-1.15</td>
+<td align="right">0.94</td>
+<td align="right">3.33</td>
+</tr>
+<tr class="odd">
+<td align="left">30 Muude transpordivahendite tootmine</td>
+<td align="right">-0.28</td>
+<td align="right">-0.85</td>
+<td align="right">1.58</td>
+<td align="right">0.67</td>
+</tr>
+<tr class="even">
+<td align="left">20 Kemikaalide ja keemiatoodete tootmine</td>
+<td align="right">-0.38</td>
+<td align="right">0.30</td>
+<td align="right">-4.45</td>
+<td align="right">-2.82</td>
+</tr>
+<tr class="odd">
+<td align="left">31 Mooblitootmine</td>
+<td align="right">-0.82</td>
+<td align="right">-1.53</td>
+<td align="right">1.12</td>
+<td align="right">1.18</td>
+</tr>
+<tr class="even">
+<td align="left">29 Mootorsoidukite, haagiste ja poolhaagiste
+tootmine</td>
+<td align="right">-1.06</td>
+<td align="right">0.23</td>
+<td align="right">1.40</td>
+<td align="right">1.09</td>
+</tr>
+<tr class="odd">
+<td align="left">18 Trukindus ja salvestiste paljundus</td>
+<td align="right">-1.09</td>
+<td align="right">-1.56</td>
+<td align="right">2.95</td>
+<td align="right">-0.73</td>
+</tr>
+<tr class="even">
+<td align="left">28 Mujal liigitamata masinate ja seadmete tootmine</td>
+<td align="right">-1.16</td>
+<td align="right">-1.76</td>
+<td align="right">1.48</td>
+<td align="right">1.22</td>
+</tr>
+<tr class="odd">
+<td align="left">17 Paberi ja pabertoodete tootmine</td>
+<td align="right">-1.65</td>
+<td align="right">-1.28</td>
+<td align="right">54.38</td>
+<td align="right">-1.22</td>
+</tr>
+<tr class="even">
+<td align="left">11 Joogitootmine</td>
+<td align="right">-1.94</td>
+<td align="right">-1.17</td>
+<td align="right">-14.84</td>
+<td align="right">-3.04</td>
+</tr>
+<tr class="odd">
+<td align="left">23 Muude mittemetalsetest mineraalidest toodete
+tootmine</td>
+<td align="right">-2.24</td>
+<td align="right">-2.00</td>
+<td align="right">4.32</td>
+<td align="right">1.83</td>
+</tr>
+<tr class="even">
+<td align="left">27 Elektriseadmete tootmine</td>
+<td align="right">-2.43</td>
+<td align="right">-2.30</td>
+<td align="right">-3.58</td>
+<td align="right">-5.44</td>
+</tr>
+<tr class="odd">
+<td align="left">33 Masinate ja seadmete remont, hooldus ja
+paigaldus</td>
+<td align="right">-2.60</td>
+<td align="right">-2.56</td>
+<td align="right">-2.00</td>
+<td align="right">-5.60</td>
+</tr>
+<tr class="even">
+<td align="left">10 Toiduainete tootmine</td>
+<td align="right">-9.71</td>
+<td align="right">-5.61</td>
+<td align="right">-0.86</td>
+<td align="right">-7.70</td>
+</tr>
+<tr class="odd">
+<td align="left">12 Tubakatoodete tootmine</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+</tr>
+<tr class="even">
+<td align="left">19 Koksi ja puhastatud naftatoodete tootmine</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+</tr>
+<tr class="odd">
+<td align="left">21 Pohifarmaatsiatoodete ja ravimpreparaatide
+tootmine</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+</tr>
+<tr class="even">
+<td align="left">24 Metallitootmine</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+<td align="right">NA</td>
+</tr>
+</tbody>
+</table>
+<pre><code>## Warning: Removed 4 rows containing missing values or values outside the scale range
+## (`geom_point()`).</code></pre>
+<pre><code>## Warning: Removed 4 rows containing missing values or values outside the scale range
+## (`geom_text()`).</code></pre>
+<p><img src="Alamjaotus_t%C3%B6%C3%B6stus_files/figure-html/unnamed-chunk-4-1.png" alt="" width="672" /></p>
+<p>Joonis tulu ja kasumi kohta</p>
+<pre><code>## Warning: Removed 4 rows containing missing values or values outside the scale range
+## (`geom_point()`).</code></pre>
+<pre><code>## Warning: Removed 4 rows containing missing values or values outside the scale range
+## (`geom_text()`).</code></pre>
+<p><img src="Alamjaotus_t%C3%B6%C3%B6stus_files/figure-html/unnamed-chunk-5-1.png" alt="" width="672" /></p>
+<p><img src="Alamjaotus_t%C3%B6%C3%B6stus_files/figure-html/unnamed-chunk-6-1.png" alt="" width="672" /></p>
+</div>
+
+
+
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>
